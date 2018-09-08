@@ -1,6 +1,6 @@
 Welcome to the Unity-Job-Search wiki!
 
-## **About**
+## **General**
 [Project Description](https://github.com/SCCapstone/Unity-Job-Search/wiki/Project-Description)
 
 ## **Personal Logs**
