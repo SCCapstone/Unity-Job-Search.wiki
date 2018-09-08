@@ -1,9 +1,9 @@
 Welcome to the Unity-Job-Search wiki!
 
-**## About**
+## **About**
+[Project Description](https://github.com/SCCapstone/Unity-Job-Search/wiki/Project-Description)
 
-
-# **Personal Logs**
+## **Personal Logs**
 [Hung Nguyen's Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Hung-Nguyen-Personal-Log)
 
 [Victor Phillips Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Victor-Phillips-Log)
