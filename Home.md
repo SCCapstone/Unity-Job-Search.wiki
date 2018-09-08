@@ -10,6 +10,6 @@ Welcome to the Unity-Job-Search wiki!
 
 [Khalil's Personal Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Khalil's-Project-Log)
 
-[Matthew Rickabaugh Personal Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Matthew-Rickabaugh-Log)
+[Matthew Rickabaugh Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Matthew-Rickabaugh-Log)
 
 [Brooks Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Brooks---Log)
