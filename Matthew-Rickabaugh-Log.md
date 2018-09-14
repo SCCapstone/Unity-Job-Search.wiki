@@ -1,4 +1,8 @@
-**Sep 7. 2018**
+**Sep 14, 2018**
+
+Meeting with client was pushed back to next week, because of hurricane. Also discussed ideas for future milestones, as well as read/watched tutorial videos for Unity.
+
+**Sep 7, 2018**
 
 Joined team Repo, decided meet up dates (M/W/F), discussed team roles (I can be the Editor/Analyst).
 
