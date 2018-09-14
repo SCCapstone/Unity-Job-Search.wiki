@@ -14,4 +14,5 @@ Welcome to the Unity-Job-Search wiki!
 
 [Brooks Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Brooks---Log)
 
+## **Meeting Notes/Other**
 [Vidal Meeting Notes](https://github.com/SCCapstone/Unity-Job-Search/wiki/Vidal-Meeting-Notes)
