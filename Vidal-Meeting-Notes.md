@@ -2,6 +2,12 @@
 
 USC closed, so we are [meeting online](https://github.com/orgs/SCCapstone/teams/unity-job-search/discussions/2).
 
+For next meeting:
+- Determine which Unity packages/assets/libraries you will need, find them, 
+- Learn Unity
+- Meet client
+- Work on Milestones, as usual
+
 
 # Members
 
