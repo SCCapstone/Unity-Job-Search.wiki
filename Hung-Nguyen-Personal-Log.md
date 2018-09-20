@@ -6,3 +6,8 @@
 * Scheduled meet with client to discuss SDLC and more info on project and to see how creative we can go
 * Whole week cancelled due to Hurricane Florence
 * Discussed Milestones online and M4 deadline was extended.
+
+**September 17th - 21th 2018**
+* Met with client to discuss details and SDLC of the project
+* Learning Unity3D
+* Finishing project description page and designs for Milestone 4 and 5
