@@ -6,7 +6,7 @@
 
 [Victor Phillips Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Victor-Phillips-Log)
 
-[Khalil's Personal Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Khalil's-Project-Log)
+[Khalil Ulmer Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Khalil's-Project-Log)
 
 [Matthew Rickabaugh Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Matthew-Rickabaugh-Log)
 
