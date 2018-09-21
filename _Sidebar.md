@@ -17,6 +17,6 @@
 
 [Persona: Business Student](https://github.com/SCCapstone/Unity-Job-Search/wiki/Persona:-Business-Student)
 
-[Persona: Alumni](https://github.com/SCCapstone/Unity-Job-Search/wiki/Persona-%233)
+[Persona: Alumni](https://github.com/SCCapstone/Unity-Job-Search/wiki/Persona:-Alumni)
 ## **Meeting Notes/Other**
 [Vidal Meeting Notes](https://github.com/SCCapstone/Unity-Job-Search/wiki/Vidal-Meeting-Notes)
