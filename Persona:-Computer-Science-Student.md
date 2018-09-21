@@ -1,1 +1,1 @@
-TODO everything
+![](http://tdps.umd.edu/sites/default/files/images/Vaughn%20Midder.jpg)
