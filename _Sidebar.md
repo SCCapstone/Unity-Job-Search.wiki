@@ -10,7 +10,7 @@
 
 [Matthew Rickabaugh Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Matthew-Rickabaugh-Log)
 
-[Brooks Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Brooks---Log)
+[Brooks Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/RukiaBrooks---Log)
 
 ## **Personas**
 [Persona: Computer Science Student](https://github.com/SCCapstone/Unity-Job-Search/wiki/Persona:-Computer-Science-Student)
