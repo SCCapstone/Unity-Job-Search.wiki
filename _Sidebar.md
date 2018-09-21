@@ -13,7 +13,7 @@
 [Brooks Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Brooks---Log)
 
 ## **Personas**
-[Persona #1](https://github.com/SCCapstone/Unity-Job-Search/wiki/Persona-%231)
+[Persona: Computer Science Student](https://github.com/SCCapstone/Unity-Job-Search/wiki/Persona:-Computer-Science-Student)
 
 [Persona #2](https://github.com/SCCapstone/Unity-Job-Search/wiki/Persona-%232)
 
