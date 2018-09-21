@@ -1,3 +1,4 @@
+![](https://i.kinja-img.com/gawker-media/image/upload/s--gcQF3I0X--/c_scale,f_auto,fl_progressive,q_80,w_800/sefn1mndrjyh97vvkwpz.jpg) <!-- .element height="50%" width="0%" --> \
 **Name:** Bobby Hill \
 **Age:** 18 \
 **Income:** N/A \
