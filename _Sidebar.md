@@ -1,6 +1,8 @@
 ## **General**
 [Project Description](https://github.com/SCCapstone/Unity-Job-Search/wiki/Project-Description)
 
+[Rough Design](https://github.com/SCCapstone/Unity-Job-Search/wiki/Rough-Design)
+
 ## **Personal Logs**
 [Hung Nguyen's Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Hung-Nguyen-Personal-Log)
 
