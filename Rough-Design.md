@@ -5,6 +5,10 @@
 > Map Selection Screen #1:
 The Map Selection Screen acts as hub for the app. To teleport between nodes you can move the cursor using the Oculus bluetooth controller. The available nodes will be the Career Center, the Career Fair, a company for the mock interview, and then once the four stages have been completed you pick a career. The gear serves as an option menu for any accessibility features.
 
+# Alternative Map Screen
+![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/Map_Selection_Version%202.png?token=AFVQ204Qo5PKl_VIzmYqhNTVeRC6lb2Hks5brnE9wA%3D%3D)
+> Alternative Map Screen will act as an alternative hub. There will be a panoramic of a dorm room, with these options floating as UI options. 
+
 # Career Center
 ![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/Career_Center.png?token=AFVQ2wxPDoJgSXhqj1T8q0vLcRVYG2fJks5brm6dwA%3D%3D)
 > Career Center Screen : 
@@ -22,6 +26,5 @@ The Career Center Screen will show a panoramic of the career center while audio 
 ![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/Career_Fair.png?token=AFVQ27Q_UfWTwHCSLxvRvkW-axfH6XZPks5brnA5wA%3D%3D)
 > Mock Interview screen will play audio about how to dress for an interview, what sort of questions you might be asked in the interview, and give you a general feeling of how interviews go. You'll have the options to play, pause, and rewind things.
 
-# Alternative Map Screen
-![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/Map_Selection_Version%202.png?token=AFVQ204Qo5PKl_VIzmYqhNTVeRC6lb2Hks5brnE9wA%3D%3D)
-> Alternative Map Screen will act as an alternative hub. There will be a panoramic of a dorm room, with these options floating as UI options.
+All of the UI's or scenes will be in 360 and so the images will be a panoramic.
+
