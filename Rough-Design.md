@@ -25,7 +25,7 @@ The Career Center Screen will show a panoramic of the career center while audio 
 > The career fair will detail information about the career fair and the different fairs available for different students. After the end of this explanation you will have the opportunity to do a mock interview. 
 
 # Mock Interview
-![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/Career_Fair.png?token=AFVQ27Q_UfWTwHCSLxvRvkW-axfH6XZPks5brnA5wA%3D%3D)
+![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Mock.png?raw=true)
 > Mock Interview screen will play audio about how to dress for an interview, what sort of questions you might be asked in the interview, and give you a general feeling of how interviews go. You'll have the options to play, pause, and rewind things.
 
 All of the UI's or scenes will be in 360 and so the images will be a panoramic.
