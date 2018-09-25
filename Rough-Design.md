@@ -17,6 +17,8 @@ The Career Center Screen will show a panoramic of the career center while audio 
 # Resume Screen
 ![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/Example_Resume.png?token=AFVQ2-u7KD6tGHq2djHt7tgqpQRXF5-Zks5brm-MwA%3D%3D)
 > Resume Screen showcases an example resume and gives information and tips for creating a professional resume. You have the options to change the volume. You also have further options to pause, play, and rewind if you need to as indicated by the gear icon. 
+![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/etc.png?raw=true)
+> Another example of how the rough design of the Resume Screen
 
 # Career Fair
 ![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/Career_Fair.png?token=AFVQ27Q_UfWTwHCSLxvRvkW-axfH6XZPks5brnA5wA%3D%3D)
