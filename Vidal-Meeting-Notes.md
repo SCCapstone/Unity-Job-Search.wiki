@@ -1,3 +1,22 @@
+### Sep 26, 2018
+- Rukia Brooks [@rukiab](https://github.com/rukiab) (sick)
+
+Oculus Go.
+
+Make VR for job hunting experience.
+- have 360 photos, shows. Use Unity to show.
+- build a google-map street-view type UI
+- Have browser pop
+- mock interview
+- other interactions
+
+Need to have more details on various interactions.
+
+For next meeting:
+- [GitHub for Unity | Bring Git and GitHub into Unity](https://unity.github.com/)
+- [Git Large File Storage](https://git-lfs.github.com/)
+- work on milestones
+
 ### Sep 12, 2018
 
 USC closed, so we are [meeting online](https://github.com/orgs/SCCapstone/teams/unity-job-search/discussions/2).
