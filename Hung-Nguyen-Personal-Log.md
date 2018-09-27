@@ -11,3 +11,8 @@
 * Met with client to discuss details and SDLC of the project
 * Learning Unity3D
 * Finishing project description page and designs for Milestone 4 and 5
+
+**September 24th - 28th 2018**
+* Met with Dr. Vidal regarding project to think of more features /interactions
+* Learning Unity for Research Milestone
+* Working on Detailed Design Milestone
