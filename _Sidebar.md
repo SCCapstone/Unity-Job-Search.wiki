@@ -3,6 +3,8 @@
 
 [Rough Design](https://github.com/SCCapstone/Unity-Job-Search/wiki/Rough-Design)
 
+[Detailed Design](https://github.com/SCCapstone/Unity-Job-Search/wiki/Detailed-Design)
+
 ## **Personal Logs**
 [Hung Nguyen's Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Hung-Nguyen-Personal-Log)
 
