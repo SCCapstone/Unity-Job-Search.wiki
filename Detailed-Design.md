@@ -10,7 +10,7 @@ EXPLANATION OF DIAGRAM/FLOW of the App.
 > This screen will show the user a "To do" list of tasks they need to complete in order to successfully find a job given the resources at USC. These tasks would include things such as "creating a resume" "talking to the career center" and "visiting the career fair".
 ## Working Resume 
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Working%20on%20Resume.png)
-> The users will be asked to make a resume. The idea is to let them choose from a list of example resumes, some being bad options and some better. 
+> The users will be asked to make a resume. The idea is to let them choose from a list of example resumes, some being bad options and some better. Their choices will affect how the mock interviews turn out, as well as the end goal: getting a job.
 ## Handshake 
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Handshake%20Profile%20Completion.png)
 > Stuff here
