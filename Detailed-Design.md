@@ -1,7 +1,5 @@
 EXPLANATION OF DIAGRAM/FLOW of the App. 
 
-# USC Color Scheme 
-
 ## Tutorial
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Tutorial-Intro%20Screen.png)
 > Stuff here
