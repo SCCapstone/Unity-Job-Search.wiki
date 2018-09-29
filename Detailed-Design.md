@@ -1,4 +1,6 @@
-EXPLANATION OF DIAGRAM/FLOW of the App. 
+## Flow of the application
+
+Before starting the application, there will be a tutorial scene to help users with the controls and how to interact with the environment. Most of the scenes will be taken with a 3D 360 Camera so all the pictures/designs below will naturally be all in 3D panoramic. Once the user completes the tutorial, they will have options/todo list to complete. Users will not have to do it in any order and will be able to select any choices. 
 
 ## Tutorial
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Tutorial-Intro%20Screen.png)
