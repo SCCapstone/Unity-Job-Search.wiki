@@ -19,7 +19,7 @@ Before starting the application, there will be a tutorial scene to help users wi
 > The mock interview will be a 1-on-1 back and forth dialogue between the user and interviewer. There will be pre-existing choices for the user to select during their conversation and depending on the choices they select, different scenarios will pop up and recommendations of what to say will be given when the mock interview is finished. 
 ## Career Center
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Career%20Center%20with%20Objectives.png)
-> Stuff here
+> The Career Center will serve mainly as an information hub for the user. Here, the user will interact with virtual staff as they offer more advice and strategy. If the user wants to rehear any advice they received from other scenes, they can find it here, as well as the information they missed.
 ## Job fair
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Job%20Fair%20with%20Objectives.jpg)
 > Stuff here
