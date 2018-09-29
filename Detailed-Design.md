@@ -11,7 +11,7 @@ EXPLANATION OF DIAGRAM/FLOW of the App.
 > The users will be asked to make a resume. The idea is to let them choose from a list of example resumes, some being bad options and some better. Their choices will affect how the mock interviews turn out, as well as the end goal: getting a job.
 ## Handshake 
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Handshake%20Profile%20Completion.png)
-> Stuff here
+> Once the user selects "Complete Handshake Profile" in the Todo List, then they will be directed to this screen. The user would be able to complete their profile similar to the current Handshake as well as Linkedin. There will be recommendations on how a profile should look like, what to include and to exclude. 
 ## Mock interview
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/1-on-1%20Interview.jpg)
 > Stuff here
