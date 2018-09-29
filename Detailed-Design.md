@@ -1,4 +1,4 @@
-EXPLANATION OF DIAGRAM. 
+EXPLANATION OF DIAGRAM/FLOW of the App. 
 
 # USC Color Scheme 
 
