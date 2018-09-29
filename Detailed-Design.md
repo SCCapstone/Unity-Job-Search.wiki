@@ -22,6 +22,6 @@ Before starting the application, there will be a tutorial scene to help users wi
 > The Career Center will serve mainly as an information hub for the user. Here, the user will interact with virtual staff as they offer more advice and strategy. If the user wants to rehear any advice they received from other scenes, they can find it here, as well as the information they missed.
 ## Job fair
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Job%20Fair%20with%20Objectives.jpg)
-> Stuff here
+> The Job Fair provides the user with perspective into how the USC Job Fair will look and be organized. The user will interact with the characters with markers above their heads, initiating a conversation scene where the user will be greeted with introductions from different companies.
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Job%20Fair%20Mario%20Zoom.jpg)
-> Stuff here
+> Each time the user interacts with a character within the Job Fair, the player will be teleported over to where that character is standing. From here the character will initiate dialogue with the user; describing their company, and asking questions about the user's resume.
