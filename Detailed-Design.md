@@ -2,6 +2,8 @@
 
 Before starting the application, there will be a tutorial scene to help users with the controls and how to interact with the environment. Most of the scenes will be taken with a 3D 360 Camera so all the pictures/designs below will naturally be all in 3D panoramic. Once the user completes the tutorial, they will have options/todo list to complete. Users will not have to do it in any order and will be able to select any choices. Each scene/part will have different interactions for users to interact with the environment. 
 
+**Examples/Designs below are sample to display how the environment and scene will look like for when we actually receive our 3D 360 Camera.**
+
 ## Tutorial
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Tutorial-Intro%20Screen.png)
 > This will be the first thing a new user sees. They will be given step by step instructions on how to start the job searching process from the laptop on their desk. From here they will be able to interact with the laptop with the controllers.
