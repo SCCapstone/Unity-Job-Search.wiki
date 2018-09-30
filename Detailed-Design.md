@@ -4,6 +4,10 @@ Before starting the application, there will be a tutorial scene to help users wi
 
 **Examples/Designs below are sample to display how the environment and scene will look like for when we actually receive our 3D 360 Camera.**
 
+##Color Scheme
+![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/Color_Scheme.png?token=AFVQ2yTbbVAMHPQ9W-lYx_WL59sd0BbFks5buoVSwA%3D%3D)
+
+
 ## Tutorial
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Tutorial-Intro%20Screen.png)
 > This will be the first thing a new user sees. They will be given step by step instructions on how to start the job searching process from the laptop on their desk. From here they will be able to interact with the laptop with the controllers.
