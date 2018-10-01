@@ -2,6 +2,7 @@ Week 4: September 28th 2018
 ----------------------------------------------------------------------------------------------------------------------------
 * Met with Dr. Vidal about the project progression and ideas.
 * Worked with group on detailed concept ideas.
+* Learning Unity for Research Milestone
 
 Week 3: September 21st 2018
 ----------------------------------------------------------------------------------------------------------------------------
