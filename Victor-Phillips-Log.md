@@ -1,3 +1,8 @@
+Week 4: September 28th 2018
+----------------------------------------------------------------------------------------------------------------------------
+* Met with Dr. Vidal about the project progression and ideas.
+* Worked with group on detailed concept ideas.
+
 Week 3: September 21st 2018
 ----------------------------------------------------------------------------------------------------------------------------
 * Met with the group to finish Milestones 4 and 5
