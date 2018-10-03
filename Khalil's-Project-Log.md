@@ -1,8 +1,8 @@
 Week #04 - 09/28/2018
 --------------------------------------------------------------------------------------------------------------------------
-*Scheduled meeting with Dr. Fiedler
-*Determined the type of 3D camera that we will have access to
-*Curated and edited images for detailed project design
+* Scheduled meeting with Dr. Fiedler
+* Determined the type of 3D camera that we will have access to
+* Curated and edited images for detailed project design
 
 Week #03 - 09/21/2018
 --------------------------------------------------------------------------------------------------------------------------
