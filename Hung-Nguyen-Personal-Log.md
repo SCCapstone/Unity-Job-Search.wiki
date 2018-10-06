@@ -16,3 +16,7 @@
 * Met with Dr. Vidal regarding project to think of more features /interactions
 * Learning Unity for Research Milestone
 * Working on Detailed Design Milestone
+
+**October 1st - 5th 2018**
+* Met with client to get Oculus gear
+* Working on Research Milestone
