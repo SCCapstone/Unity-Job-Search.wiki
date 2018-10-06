@@ -1,3 +1,11 @@
+**Oct 5, 2018**
+
+Met with client on Thursday, discussed our ideas, showed him the Detailed Design wiki****. The client gave us an Oculus Go. Worked on the Research Milestone. 
+
+**Sep 29, 2018**
+
+Met with group to brainstorm about the Detailed Design Milestone. Fleshed out ideas about different scenarios the user would encounter. Helped team make mock-up images of these scenarios, as well as explanations of how they would work and flow together. Finished the Detailed Design Milestone by pushing these images and explanations to the wiki. Worked the on the Research Milestone.
+
 **Sep 22, 2018**
 
 Met with client to discuss goals of the project. Met with group to discuss persona ideas, and finish Milestone 4 and 5. Finished the 'Persona 2: Business Student' wiki. Conducted Unity research.
