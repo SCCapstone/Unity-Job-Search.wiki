@@ -1,3 +1,24 @@
+### Oct 10, 2018
+
+Got oculus go from client. 
+
+Team will be taking photos with 360 camera. Client wants training to use the camera.
+
+Have been learning Unity. 
+
+You can load a 360 image into a a Unity+oculus app using built-in libraries provided by oculus.
+
+In requirements:
+- todo list might be a room with doors instead
+- detail what resume choices are available, how they affect interview, how does the user choose.
+- detail handshake experience: what happens there, how does it look
+- detail mock interview
+- and the rest
+
+For next meeting:
+- requirements: specify details, as above.
+
+
 ### Sep 26, 2018
 - Rukia Brooks [@rukiab](https://github.com/rukiab) (sick)
 
@@ -26,6 +47,7 @@ For next meeting:
 - Learn Unity
 - Meet client
 - Work on Milestones, as usual
+
 
 
 # Members
