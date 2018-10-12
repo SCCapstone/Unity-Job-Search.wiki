@@ -1,3 +1,8 @@
+Week 6: October 12th 2018
+----------------------------------------------------------------------------------------------------------------------------
+* Met with group to complete requirements milestone.
+* Worked on research milestone independently.
+
 Week 5: October 5th 2018
 ----------------------------------------------------------------------------------------------------------------------------
 * Met with client to pick up Oculus Go
