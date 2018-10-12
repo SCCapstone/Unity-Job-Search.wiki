@@ -1,9 +1,17 @@
 **Examples/Designs below are sample to display how the environment and scene will look like for when we actually receive our 3D 360 Camera.**
 
-## Tutorial
+## [1.0] Implement Tutorial Scene
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Tutorial-Intro%20Screen.png)
-> This will be the first thing a new user sees. They will be given step by step instructions on how to start the job searching process from the laptop on their desk. From here they will be able to interact with the laptop with the controllers.
-## Laptop Interaction
+> [1.1] Create 3D Unity "Dorm Room" Scene (bed, desk, window, etc.). <br/>
+> [1.2] Write player camera scripts. <br/>
+> [1.2.1] xyz axis camera movement. <br/>
+> [1.3] Write Oculus Go remote control scripts. <br/>
+> [1.3.1] Teleport player to designated locations. <br/>
+> [1.3.2] Point and click to activate interactable objects. <br/>
+> [1.4] Develop Interactable Objects (Laptop, Bulletin Board, Door, etc.) <br/>
+> [1.4.1] Laptop: will be used to complete the Handshake and Resume exercises. Screen should enlarge and display corresponding information depending on which exercise is chosen. <br/>
+> [1.4.2] Bulletin Board: Displays all exercises (Handshake, Resume, Mock Interview, Career Center, Career Fair), teleports user to the destination of the exercise they chose. <br/>
+> [1.4.3] Door: will lead the user to a brief overview of all exercises, will be faster but less interactive (a tour). <br/>
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Laptop%20Interaction.png)
 >[2.0] Bulletin Board and door for selection of scenes you want to go to <br/>  
 >[2.1] The door will be a quick experience/tour <br/>
