@@ -33,7 +33,16 @@
 > [3.4] Player is teleported back to the "Dorm Room" Unity scene after completing the mini-game and reviewing their score. <br/> 
 ## Mock interview
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/1-on-1%20Interview.jpg)
-> The mock interview will be a 1-on-1 back and forth dialogue between the user and interviewer. There will be pre-existing choices for the user to select during their conversation and depending on the choices they select, different scenarios will pop up and recommendations of what to say will be given when the mock interview is finished. 
+> [4.1] User will be given the choice to enter a mock interview after selecting a employer to talk to. <br/>
+> [4.2] The employer will ask questions and the user will be presented with dialog options to reply with. <br/>
+> [4.3] The user will point to the options displayed on their HUD with the Oculus Go remote, and select one. <br/>
+> [4.4] Different options will either increase or decrease the employer's opinion of the user, this will act as the user's "score". <br/>
+> [4.5] The employer's questions or demeanor may change if the user's "score" gets too low. <br/>
+> [4.6] If the user's score drops too low before the end of the interview game, then the employer will end it early. <br/>
+> [4.7] By the end of the interview game, the employer will bid farewell to the user. <br/>
+> [4.8] If the score was high, he'll say something of "I look forward to talking to you again" to let the player know they did well. <br/>
+> [4.9] If the user scored high, they will recieve a phone call from the employer once they get back to their dorm at the end of the day. <br/>
+
 ## Career Center && Job fair
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Career%20Center%20with%20Objectives.png)
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Job%20Fair%20with%20Objectives.jpg)
