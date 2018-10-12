@@ -5,6 +5,7 @@
 
 [Detailed Design](https://github.com/SCCapstone/Unity-Job-Search/wiki/Detailed-Design)
 
+[Requirements](https://github.com/SCCapstone/Unity-Job-Search/wiki/Requirements)
 ## **Personal Logs**
 [Hung Nguyen's Log](https://github.com/SCCapstone/Unity-Job-Search/wiki/Hung-Nguyen-Personal-Log)
 
