@@ -5,7 +5,6 @@
 > This will be the first thing a new user sees. They will be given step by step instructions on how to start the job searching process from the laptop on their desk. From here they will be able to interact with the laptop with the controllers.
 ## Laptop Interaction
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Laptop%20Interaction.png)
-<br/>
 >[2.0] Bulletin Board for selection of scenes you want to go to <br/>  
 >[2.1] The door will be a quick experience/tour <br/>
 >[2.2] If door is selected, it will go through all the scenes and lets the user have a quick experience <br/>
