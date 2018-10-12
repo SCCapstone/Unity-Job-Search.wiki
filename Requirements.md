@@ -47,12 +47,13 @@
 > [5.2] Teleport Nodes - serve as a way of traveling in 3D space using the Oculus Pointer device as shown in 
   image below.<br/> 
 <br/>
-![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/VR_Movement.gif?raw=true)
+![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/VR_Movement.gif)
 <br/>
 > [5.3] Career Fair Scene - User will use teleport nodes to move around Career Fair and talk to individuals. 
-  The user then picks through a predefined selection of choices that serve as examples of what to do and not to do at a Career Fair as evidenced in the figure below.<br/>
+> The user then picks through a predefined selection of choices that serve as examples of what to do and not 
+> to do at a Career Fair as evidenced in the figure below.<br/>
  <br/>
-![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/VR_Dialogue.gif?raw=true)
+![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/VR_Dialogue.gif)
 <br/>
 
 > [6.1] Create 3D Unity "Career Center" Scene <br/> 
