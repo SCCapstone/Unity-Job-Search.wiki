@@ -1,14 +1,18 @@
+Week 5: October 5th 2018
+----------------------------------------------------------------------------------------------------------------------------
+* Met with client to pick up Oculus Go
+
 Week 4: September 28th 2018
 ----------------------------------------------------------------------------------------------------------------------------
 * Met with Dr. Vidal about the project progression and ideas.
 * Worked with group on detailed concept ideas.
-* Learning Unity for Research Milestone
+* Learning Unity for Research Milestone.
 
 Week 3: September 21st 2018
 ----------------------------------------------------------------------------------------------------------------------------
-* Met with the group to finish Milestones 4 and 5
+* Met with the group to finish Milestones 4 and 5.
 * Researching Unity, tutorials, etc.
-* Researching Oculus Go
+* Researching Oculus Go.
 
 Week 2: September 7th 2018
 ----------------------------------------------------------------------------------------------------------------------------
