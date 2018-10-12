@@ -1,3 +1,7 @@
+**Oct 12, 2018**
+
+Met with group to complete the Requirement Milestone. Brainstormed more ideas to implement for the Tutorial and Resume/Handshake scenes. Worked on the Research Milestone.
+
 **Oct 5, 2018**
 
 Met with client on Thursday, discussed our ideas, showed him the Detailed Design wiki****. The client gave us an Oculus Go. Worked on the Research Milestone. 
