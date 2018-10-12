@@ -42,15 +42,13 @@
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Career%20Center%20with%20Objectives.png)
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Job%20Fair%20with%20Objectives.jpg)
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Job%20Fair%20Mario%20Zoom.jpg)
-> [5.0] Implement Career Center && Job Fair Scenes
-> [5.1] Create 3D Unity "Career Fair" Scene (Teleport Nodes, Booths, VR-Dialogue UI). 
+> [5.0] Implement Career Center && Job Fair Scenes. <br/> 
+> [5.1] Create 3D Unity "Career Fair" Scene (Teleport Nodes, Booths, VR-Dialogue UI).  <br/> 
 > [5.2] Teleport Nodes - serve as a way of traveling in 3D space using the Oculus Pointer device as shown in 
-  Figure 1.1.
+  Figure 1.1.<br/> 
 > [5.3] Career Fair Scene - User will use teleport nodes to move around Career Fair and talk to individuals. 
-  The user then picks through a predefined
-  selection of choices that serve as examples of what to do and not to do at a Career Fair as evidenced in 
-  Figure 1.2.
+  The user then picks through a predefined selection of choices that serve as examples of what to do and not to do at a Career Fair as evidenced in Figure 1.2.<br/> 
 
-> [6.1] Create 3D Unity "Career Center" Scene 
-> [6.2] UI Playback - play audio of someone talking about the resources of the career center.
-> [6.3] Skybox Panorama - Upload skybox of Panorama of Career Center.
+> [6.1] Create 3D Unity "Career Center" Scene <br/> 
+> [6.2] UI Playback - play audio of someone talking about the resources of the career center.<br/> 
+> [6.3] Skybox Panorama - Upload skybox of Panorama of Career Center.<br/> 
