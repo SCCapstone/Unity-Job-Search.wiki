@@ -27,11 +27,8 @@
 ## Mock interview
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/1-on-1%20Interview.jpg)
 > The mock interview will be a 1-on-1 back and forth dialogue between the user and interviewer. There will be pre-existing choices for the user to select during their conversation and depending on the choices they select, different scenarios will pop up and recommendations of what to say will be given when the mock interview is finished. 
-## Career Center
+## Career Center && Job fair
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Career%20Center%20with%20Objectives.png)
-> The Career Center will serve mainly as an information hub for the user. Here, the user will interact with virtual staff as they offer more advice and strategy. If the user wants to rehear any advice they received from other scenes, they can find it here, as well as the information they missed.
-## Job fair
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Job%20Fair%20with%20Objectives.jpg)
-> The Job Fair provides the user with perspective into how the USC Job Fair will look and be organized. The user will interact with the characters with markers above their heads, initiating a conversation scene where the user will be greeted with introductions from different companies.
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Job%20Fair%20Mario%20Zoom.jpg)
-> Each time the user interacts with a character within the Job Fair, the player will be teleported over to where that character is standing. From here the character will initiate dialogue with the user; describing their company, and asking questions about the user's resume.
+> [5.0]
