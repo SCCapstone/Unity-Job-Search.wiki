@@ -20,3 +20,8 @@
 **October 1st - 5th 2018**
 * Met with client to get Oculus gear
 * Working on Research Milestone
+
+**October 8th - 12th 2018**
+* Met with Dr. Vidal
+* Learning Unity for Research Milestone
+* Working on Requirements Milestone
