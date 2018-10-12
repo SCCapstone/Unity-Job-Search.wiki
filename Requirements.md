@@ -5,7 +5,13 @@
 > This will be the first thing a new user sees. They will be given step by step instructions on how to start the job searching process from the laptop on their desk. From here they will be able to interact with the laptop with the controllers.
 ## Laptop Interaction
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Laptop%20Interaction.png)
-> 2.0
+<br/>
+>[2.0] Bulletin Board for selection of scenes you want to go to <br/>  
+>[2.1] The door will be a quick experience/tour <br/>
+>[2.2] If door is selected, it will go through all the scenes and lets the user have a quick experience <br/>
+>[2.3] if user selects on bulletin board, there will be a confirmation window that details the selected location for a more in depth experience <br/>
+>[2.4] C# Scripts for interactions with the door, bulletin board and teleportation <br/>
+
 ## Working Resume 
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Working%20on%20Resume.png)
 > The users will be asked to make a resume. The idea is to let them choose from a list of example resumes, some being bad options and some better. Their choices will affect how the mock interviews turn out, as well as the end goal: getting a job.
