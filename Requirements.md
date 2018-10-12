@@ -10,7 +10,6 @@
 > [1.3.1] Teleport player to designated locations. <br/>
 > [1.3.2] Point and click to activate interactable objects. <br/>
 > [1.4] Develop Interactable Objects (Laptop, Bulletin Board, Door, etc.) <br/>
-interactive (a tour). <br/>
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Laptop%20Interaction.png)
 >[2.0] Bulletin Board and door for selection of scenes you want to go to <br/>  
 >[2.1] The door will be a quick experience/tour <br/>
