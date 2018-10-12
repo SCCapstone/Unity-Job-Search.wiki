@@ -19,11 +19,18 @@
 >[2.3] if user selects on bulletin board, there will be a confirmation window that details the selected location for a more in depth experience <br/>
 >[2.4] C# Scripts for interactions with the door, bulletin board and teleportation <br/>
 
-## Working Resume && Handshake 
+## [3.0] Working Resume && Handshake 
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Working%20on%20Resume.png)
-> The users will be asked to make a resume. The idea is to let them choose from a list of example resumes, some being bad options and some better. Their choices will affect how the mock interviews turn out, as well as the end goal: getting a job.
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/Handshake%20Profile%20Completion.png)
-> Once the user selects "Complete Handshake Profile" in the Todo List, then they will be directed to this screen. The user would be able to complete their profile similar to the current Handshake as well as Linkedin. There will be recommendations on how a profile should look like, what to include and to exclude. 
+> [3.1] Create interactable portal for the Laptop Game Object. <br/>
+> [3.1.1] Portal teleports player to a new Unity Scene. <br/>
+> [3.2] Create an audio file explaining the "Resume/Handshake mini-game". <br/>
+> [3.3] Create interactable objects with readable text, that fall from a distance. <br/>
+> [3.3.1] Each object has something good/bad to have on resume/handshake. <br/>
+> [3.3.2] Objects are collected when interacted with, and are stored until the end of the mini-game. <br/>
+> [3.3.3] At the end of the mini-game, the texts from the objects chosen are displayed together for the player to see. <br/>
+> [3.3.4] Player recieves a grade based on what they chose (based on amount of good/bad choices). <br/>
+> [3.4] Player is teleported back to the "Dorm Room" Unity scene after completing the mini-game and reviewing their score. <br/> 
 ## Mock interview
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/1-on-1%20Interview.jpg)
 > The mock interview will be a 1-on-1 back and forth dialogue between the user and interviewer. There will be pre-existing choices for the user to select during their conversation and depending on the choices they select, different scenarios will pop up and recommendations of what to say will be given when the mock interview is finished. 
