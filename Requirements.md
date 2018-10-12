@@ -45,10 +45,16 @@
 > [5.0] Implement Career Center && Job Fair Scenes. <br/> 
 > [5.1] Create 3D Unity "Career Fair" Scene (Teleport Nodes, Booths, VR-Dialogue UI).  <br/> 
 > [5.2] Teleport Nodes - serve as a way of traveling in 3D space using the Oculus Pointer device as shown in 
-  Figure 1.1.<br/> 
+  image below.<br/> 
+<br/>
+![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/VR_Movement.gif?raw=true)
+<br/>
 > [5.3] Career Fair Scene - User will use teleport nodes to move around Career Fair and talk to individuals. 
-  The user then picks through a predefined selection of choices that serve as examples of what to do and not to do at a Career Fair as evidenced in Figure 1.2.<br/> 
+  The user then picks through a predefined selection of choices that serve as examples of what to do and not to do at a Career Fair as evidenced in the figure below.<br/>
+ <br/>
+![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/VR_Dialogue.gif?raw=true)
+<br/>
 
 > [6.1] Create 3D Unity "Career Center" Scene <br/> 
-> [6.2] UI Playback - play audio of someone talking about the resources of the career center.<br/> 
+> [6.2] UI Playback - play audio of someone talking about the resources of the career center. The audio can be paused, rewind, or fast forwarded. <br/> 
 > [6.3] Skybox Panorama - Upload skybox of Panorama of Career Center.<br/> 
