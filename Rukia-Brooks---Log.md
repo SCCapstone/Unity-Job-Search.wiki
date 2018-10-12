@@ -12,3 +12,6 @@ Worked on designing the app and working on a mock up in Unity.
 
 #October 5th, 2018
 Met with professor to get Oculus Go and set that up on my computer. Tried to  set up a playable demo of the VR app on Unity. 
+
+#October 12th, 2018
+Met with Vidal to go over app. Created navigation system using nodes, mapped out key functions, and worked on fleshing out the career center design.
