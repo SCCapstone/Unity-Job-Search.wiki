@@ -7,7 +7,7 @@ I started researching and working on a small VR Project using Unity.
 # September 21st, 2018
 Met with professor and asked quesitons about project. Started designing screens for Milestone 5: Rough Design.
 
-#September 28th, 2018
+# September 28th, 2018
 Worked on designing the app and working on a mock up in Unity.
 
 # October 5th, 2018
