@@ -1,7 +1,7 @@
 Week #05 - 10/14/2018
 --------------------------------------------------------------------------------------------------------------------------
 * Worked on research milestone
-* Worked on requirements milestone
+* Worked on requirements milestone - https://ktmn110.itch.io/research-milestone
 * Met with Vidal and further discussed project and requirements
 
 Week #04 - 10/05/2018
