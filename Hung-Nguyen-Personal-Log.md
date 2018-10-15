@@ -26,4 +26,6 @@
 * Learning Unity for Research Milestone
 * Working on Requirements Milestone
 
-https://github.com/SCCapstone/m3-SeiZed01
+**October 15th - 19th 2018**
+* Met with TA for M3 Link: https://github.com/SCCapstone/m3-SeiZed01
+
