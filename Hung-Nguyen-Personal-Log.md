@@ -25,3 +25,5 @@
 * Met with Dr. Vidal
 * Learning Unity for Research Milestone
 * Working on Requirements Milestone
+
+https://github.com/SCCapstone/m3-SeiZed01
