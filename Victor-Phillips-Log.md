@@ -2,6 +2,7 @@ Week 6: October 12th 2018
 ----------------------------------------------------------------------------------------------------------------------------
 * Met with group to complete requirements milestone.
 * Worked on research milestone independently.
+* Demo Github link https://github.com/SCCapstone/m3-vmattphillips
 
 Week 5: October 5th 2018
 ----------------------------------------------------------------------------------------------------------------------------
