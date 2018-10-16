@@ -1,3 +1,5 @@
+Milestone 3 URL: https://github.com/SCCapstone/m3-rickabm
+
 **Oct 12, 2018**
 
 Met with group to complete the Requirement Milestone. Brainstormed more ideas to implement for the Tutorial and Resume/Handshake scenes. Worked on the Research Milestone.
