@@ -15,3 +15,5 @@ Met with professor to get Oculus Go and set that up on my computer. Tried to  se
 
 # October 12th, 2018
 Met with Vidal to go over app. Created navigation system using nodes, mapped out key functions, and worked on fleshing out the career center design.
+
+https://github.com/SCCapstone/m3-rukiab
