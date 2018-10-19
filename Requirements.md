@@ -26,7 +26,7 @@
 > [3.3.1] Each object has something good/bad to have on resume/handshake. <br/>
 > [3.3.2] Objects are collected when interacted with, and are stored until the end of the mini-game. <br/>
 > [3.3.3] At the end of the mini-game, the texts from the objects chosen are displayed together for the player to see. <br/>
-> [3.3.4] Player recieves a grade based on what they chose (based on amount of good/bad choices). <br/>
+> [3.3.4] Player receives a grade based on what they chose (based on amount of good/bad choices). Each objects will have points that correspond with it and will subtract base on good/bad. <br/>
 > [3.4] Player is teleported back to the "Dorm Room" Unity scene after completing the mini-game and reviewing their score. <br/> 
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/1-on-1%20Interview.jpg) <br/>
 > [4.0] Implement Mock interview Scene <br/>
