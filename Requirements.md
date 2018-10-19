@@ -31,7 +31,7 @@
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/1-on-1%20Interview.jpg) <br/>
 > [4.0] Implement Mock interview Scene <br/>
 > [4.1] User will be given the choice to enter a mock interview after selecting a employer to talk to. <br/>
-> [4.2] The employer will ask questions and the user will be presented with dialog options to reply with. <br/>
+> [4.2] The employer will ask behavioral questions and the user will be presented with dialog options to reply with. Questions such as "Give an example of a time when...", "Describe a stressful situation at work and how you handled it.", There will be options of bad and good answers. <br/>
 > [4.3] The user will point to the options displayed on their HUD with the Oculus Go remote, and select one. <br/>
 > [4.4] Different options will either increase or decrease the employer's opinion of the user, this will act as the user's "score". <br/>
 > [4.5] The employer's questions or demeanor may change if the user's "score" gets too low. <br/>
