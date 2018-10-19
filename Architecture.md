@@ -12,6 +12,9 @@ TBD
 ## Mini Game(Resume/Handshake)
 TBD
 
+## Mock Interview
+TBD
+
 ## Career Center/Fair
 TBD
 
