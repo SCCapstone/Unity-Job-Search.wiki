@@ -4,7 +4,7 @@ We are creating a Unity 3D Application and will treat each Scene as a separate c
 ## First Person Character(User)
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/User.png?raw=true)
 
-TEXT HERE
+DESCRIPTION HERE
 
 ## Main Scene/Hub(Dorm)
 TBD
