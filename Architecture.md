@@ -2,7 +2,7 @@
 We are creating a Unity 3D Application and will treat each Scene as a separate component. There will be a First Person Character(The User) that will be the main application controller. As of now, we do not plan to use any DB to save state or data. 
 
 ## Diagram of Application
-*Add Diagram Here
+![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/GameState.diagram(1).png?token=AFVQ27RWBbodv97tiC6ihSbKbAf7g_5Mks5b08QBwA%3D%3D)
 
 ### Main Controller Functions 
 > OVRInput.GetLocalControllerPosition() <br/>
