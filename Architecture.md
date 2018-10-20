@@ -21,6 +21,7 @@ We are creating a Unity 3D Application and will use a First Person Prefab from t
 * There will be GameObjects and Components created within Unity for interaction in the scene.
 * Most of the code/scripts will be attached to the User/Player since all of the scene will be the same in that there will be GameObjects for teleportation and interaction.
 * The functions listed above will be used to check whether these GameObjects were interacted with. As well as our own functions to help with the minigame.
+* The Main Camera attached to the First Person Character Controller from the Oculus Platform SDK. Transform and Rotations will be done within our own scripts.
 
 ## Libraries/Packages
 * Oculus Integration for Unity
