@@ -24,8 +24,8 @@ TBD
 ## Mini Game(Resume/Handshake)
 TBD
 
-## Mock Interview 
-TBD Khalil
+## Mock Interview Khalil
+TBD 
 
 ## Career Center/Fair
 TBD
