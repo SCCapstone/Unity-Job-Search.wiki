@@ -16,7 +16,7 @@ We are creating a Unity 3D Application and will use a First Person Prefab from t
 * Audio Component will be added with files and through the Unity platform.
 * For the headset, we will use the OVRCameraRig prefab, which will contain the scripts OVRCameraRig.cs, OVRManager.cs.
 
-## Models
+## Models/View
 * The Hub/Main and Resume/Handshake mini game environment will be created by our team while the rest of the scene will be taken from the 3D Camera. 
 * There will be GameObjects and Components created within Unity for interaction in the scene.
 * Most of the code/scripts will be attached to the User/Player since all of the scene will be the same in that there will be GameObjects for teleportation and interaction.
