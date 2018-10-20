@@ -14,6 +14,7 @@ We are creating a Unity 3D Application and will treat each Scene as a separate c
 > OVRInput.getUp() <br/>
 > OVRInput.getDown() <br/>
 > OVRInput.RecenterController();  <br/>
+* Movement will be used with the Controller-input where whenever an object is selected then it will teleport the player to the location.
 * Audio Component will be added with files and through the Unity platform.
 * For the headset, we will use the OVRCameraRig prefab, which will contain the scripts OVRCameraRig.cs, OVRManager.cs.
 
