@@ -1,5 +1,9 @@
 Week #05 - 10/14/2018
 --------------------------------------------------------------------------------------------------------------------------
+* Developed architecture for mock interview
+
+Week #05 - 10/14/2018
+--------------------------------------------------------------------------------------------------------------------------
 * Worked on research milestone
 * Worked on requirements milestone - https://ktmn110.itch.io/research-milestone
 * Met with Vidal and further discussed project and requirements
