@@ -62,3 +62,6 @@
 > [6.1] Create 3D Unity "Career Center" Scene <br/> 
 > [6.2] UI Playback - play audio of someone talking about the resources of the career center. The audio can be paused, rewind, or fast forwarded. <br/> 
 > [6.3] Skybox Panorama - Upload skybox of Panorama of Career Center.<br/> 
+
+
+Approved.
