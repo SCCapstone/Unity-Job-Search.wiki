@@ -3,8 +3,19 @@ We are creating a Unity 3D Application and will treat each Scene as a separate c
 
 ## First Person Character(User)
 ![](https://github.com/SCCapstone/Unity-Job-Search/blob/rukiab-wiki-images/User.png?raw=true)
-
-Description to be done..
+* Will be using Oculus Platform SDK asset from [Oculus Development Kit](https://developer.oculus.com/downloads/package/oculus-platform-sdk/)
+* After importing the whole package, we will use the "OVRPlayerController" Prefab for our character
+* Since the Go has different control pads then the Rift, a script will have to be made for Input Detection in order to get the movement to work.
+### Main Controller Functions 
+> OVRInput.GetLocalControllerPosition() <br/>
+> OVRInput.GetLocalControllerRotation() <br/>
+> OVRInput.IsControllerConnected() <br/>
+> OVRInput.Get() <br/>
+> OVRInput.getUp() <br/>
+> OVRInput.getDown() <br/>
+> OVRInput.RecenterController();  <br/>
+* Audio Component will be added with files and through the Unity platform.
+* For the headset, we will use the OVRCameraRig prefab, which will contain the scripts OVRCameraRig.cs, OVRManager.cs.
 
 ## Main Scene/Hub(Dorm)
 TBD
