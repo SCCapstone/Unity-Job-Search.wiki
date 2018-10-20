@@ -1,5 +1,9 @@
 ## Architecture
-We are creating a Unity 3D Application and there will be a First Person Character(The User) that will be the main application controller. The Hub/Main and  Resume/Handshake mini game environment will be created by our team while the rest of the scene will be from the 3D Camera. 
+We are creating a Unity 3D Application and will use a First Person Prefab from the Oculus SDK that will be the main application controller. 
+
+The Hub/Main and Resume/Handshake mini game environment will be created by our team while the rest of the scene will be taken from the 3D Camera. 
+
+Most of the code/scripts will be attached to the User/Player since all of the scene will be the same in that there will be GameObjects for teleportation and interaction.
  
 ## Diagram of Application
 ![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/GameState.diagram(1).png?token=AFVQ27RWBbodv97tiC6ihSbKbAf7g_5Mks5b08QBwA%3D%3D)
