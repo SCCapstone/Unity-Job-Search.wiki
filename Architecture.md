@@ -4,7 +4,8 @@ We are creating a Unity 3D Application and will use a First Person Prefab from t
 ## Diagram of Application
 ![](https://raw.githubusercontent.com/SCCapstone/Unity-Job-Search/rukiab-wiki-images/GameState.diagram(1).png?token=AFVQ27RWBbodv97tiC6ihSbKbAf7g_5Mks5b08QBwA%3D%3D)
 
-### Main Controller Functions 
+## Oculus Development Functions
+### Controller Functions 
 > OVRInput.GetLocalControllerPosition() <br/>
 > OVRInput.GetLocalControllerRotation() <br/>
 > OVRInput.IsControllerConnected() <br/>
