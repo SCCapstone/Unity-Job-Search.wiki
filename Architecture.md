@@ -15,8 +15,12 @@ We are creating a Unity 3D Application and will use a First Person Prefab from t
 > Input.GetAxis() <br/>
 
 * Movement/Teleport will be used with the Controller-input where whenever a GameObject is selected then it will teleport the player to the location.
-* Audio Component will be added with files and through the Unity platform.
+
+### Camera Functions
+> OVRManager.display.RecenterPose() <br/>
+
 * For the headset, we will use the OVRCameraRig prefab, which will contain the scripts OVRCameraRig.cs, OVRManager.cs.
+* Audio Component will be added with files and through the Unity platform.
 
 ## Models/View
 * The Hub/Main and Resume/Handshake mini game environment will be created by our team while the rest of the scene will be taken from the 3D Camera. 
