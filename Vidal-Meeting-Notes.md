@@ -1,3 +1,12 @@
+### Oct 24, 2018
+
+Need to update the POC issues see [#8](../issues/8).
+
+For next meeting:
+- Close [#8](../issues/8) 
+- start coding
+- demo
+
 ### Oct 10, 2018
 
 Got oculus go from client. 
