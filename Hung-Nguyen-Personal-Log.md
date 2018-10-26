@@ -30,3 +30,8 @@
 * Met with TA for M3 Link: https://github.com/SCCapstone/m3-SeiZed01
 * Added more info into Requirements
 * Working on Architecture
+
+**October 22th - 26th 2018**
+* Working on Source Control Milestone
+* Learning Oculus Go and setting it up
+* Met with Dr. Vidal
