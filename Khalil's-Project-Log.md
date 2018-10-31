@@ -1,14 +1,23 @@
-Week #05 - 10/14/2018
+Week #09 - 11/04/2018
+--------------------------------------------------------------------------------------------------------------------------
+* Contacted Dr. Fiedler about meeting up to show some progress
+* Met with group to divvy up PoC work
+
+Week #08 - 10/28/2018
+--------------------------------------------------------------------------------------------------------------------------
+* Met with Dr. Vidal to discuss proof of concept
+
+Week #07 - 10/21/2018
 --------------------------------------------------------------------------------------------------------------------------
 * Developed architecture for mock interview
 
-Week #05 - 10/14/2018
+Week #06 - 10/14/2018
 --------------------------------------------------------------------------------------------------------------------------
 * Worked on research milestone
 * Worked on requirements milestone - https://ktmn110.itch.io/research-milestone
 * Met with Vidal and further discussed project and requirements
 
-Week #04 - 10/05/2018
+Week #05 - 10/05/2018
 --------------------------------------------------------------------------------------------------------------------------
 * Orchestrated VR pick-up
 
