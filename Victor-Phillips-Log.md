@@ -1,6 +1,7 @@
 Week 8: Friday, October 26th 2018
 ----------------------------------------------------------------------------------------------------------------------------
-
+* Finished GitHub Source Control Milestone
+* Met with Dr. Vidal
 Week 7: Friday, October 19th 2018
 ----------------------------------------------------------------------------------------------------------------------------
 * Met with a TA for the self research milestone
