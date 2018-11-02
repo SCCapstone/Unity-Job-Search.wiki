@@ -1,4 +1,14 @@
-Milestone 3 URL: https://github.com/SCCapstone/m3-rickabm
+**Nov 2, 2018**
+
+Met with group to divide up the issues. Worked on the Proof of Concept Milestone with group.
+
+**Oct 26. 2018**
+
+Completed Source Control Milestone with group, watched some VR tutorials.
+
+**Oct 19, 2018**
+
+Worked on Architecture Milestone.
 
 **Oct 12, 2018**
 
