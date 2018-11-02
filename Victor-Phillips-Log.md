@@ -1,3 +1,8 @@
+Week 7: October 19th 2018
+----------------------------------------------------------------------------------------------------------------------------
+* Met with a TA for the self research milestone
+* worked on requirements
+
 Week 6: October 12th 2018
 ----------------------------------------------------------------------------------------------------------------------------
 * Met with group to complete requirements milestone.
