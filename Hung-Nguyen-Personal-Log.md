@@ -35,3 +35,8 @@
 * Working on Source Control Milestone
 * Learning Oculus Go and setting it up
 * Met with Dr. Vidal
+
+**October 29th - Nov 2nd 2018**
+* Group Meet
+* Proof of Concept Development
+* Working on OVRCameraRig inside the Dorm Scene
