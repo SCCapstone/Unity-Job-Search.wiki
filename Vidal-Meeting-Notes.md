@@ -1,3 +1,17 @@
+### Nov 7, 2018
+Did not attend
+- Victor Phillips [@vmattphillips](https://github.com/vmattphillips)
+
+Still have not closed [#8](../issues/8) 
+
+Added [#34](../issues/34) 
+
+Demo: Shows a 3D model, can view. Not a 360 photo yet.
+
+For next meeting:
+- close [#34](../issues/34) 
+- demo
+
 ### Oct 24, 2018
 
 Need to update the POC issues see [#8](../issues/8).
