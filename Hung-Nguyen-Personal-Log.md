@@ -40,3 +40,9 @@
 * Group Meet
 * Proof of Concept Development
 * Working on OVRCameraRig inside the Dorm Scene
+
+**Nov 5th 2018 - Nov 9th 2018**
+* Demoed to Vidal
+* Worked on PoC
+* Movement with controller build
+ 
