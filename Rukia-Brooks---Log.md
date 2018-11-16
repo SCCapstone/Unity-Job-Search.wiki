@@ -27,6 +27,6 @@ Met with Vidal. Created Dorm Room template and tried to learn how to upload Unit
 Met with Vidal. Sat down with Hung and learned how to set up and build app on to Rift.
 
 # November 16th, 2018
-Took rift home, and worked on teleportation and interaction scripts, cleaning up clutter from the prototyping phase, added to player script by adding additional functionality for processing oculus go controller raycasting, and uploaded and tested one of our 360 photos for the panoramic skybox. 
+Took rift home, finally got rift working with all of sdks and other things, and worked on teleportation and interaction scripts, cleaning up clutter from the prototyping phase, added to player script by adding additional functionality for processing oculus go controller raycasting, and uploaded and tested one of our 360 photos for the panoramic skybox. 
 
 https://github.com/SCCapstone/m3-rukiab
