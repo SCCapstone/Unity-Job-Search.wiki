@@ -1,4 +1,12 @@
-Week 8: Friday, November 2nd 2018
+Week 11: Friday, November 16th 2018
+----------------------------------------------------------------------------------------------------------------------------
+*Met with group to get the latest version built on everyone's machines properly
+
+Week 10: Friday, November 9th 2018
+----------------------------------------------------------------------------------------------------------------------------
+* Took VR pictures of the business school career center.
+
+Week 9: Friday, November 2nd 2018
 ----------------------------------------------------------------------------------------------------------------------------
 * Met with group to work on the proof of concept.
 
