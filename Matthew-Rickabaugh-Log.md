@@ -1,8 +1,20 @@
+**Nov 23, 2018**
+
+Loaded in the 360 images into Unity and converted them into skyboxes. Then created scenes that use the skyboxes, which a functional player camera, worked on creating game objects that can be used to navigate these skybox scenes.
+
+**Nov 16, 2018**
+
+Met with client to show him our progress, mainly in the Dorm Room Scene, which served as a way to demonstrate the functionality of the Oculus Joystick. 
+
+**Nov 9, 2018**
+
+Met with group to condense ideas and decide what we want to put in the Proof of Concept. Decided to focus on the Dorm Room Scene and either the Interview Scene or the Career Center.
+
 **Nov 2, 2018**
 
 Met with group to divide up the issues. Worked on the Proof of Concept Milestone with group.
 
-**Oct 26. 2018**
+**Oct 26, 2018**
 
 Completed Source Control Milestone with group, watched some VR tutorials.
 
