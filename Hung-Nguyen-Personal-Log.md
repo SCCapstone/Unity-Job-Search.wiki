@@ -50,3 +50,7 @@
 * Met with group to work on movement
 * Tested door scripts/build
 * Getting everything in order for PoC
+
+**Nov 19th 2018 - Nov 23rd 2018**
+* Fixing Bugs and getting Unity to Build Correctly
+* THANKSGIVING BREAK
