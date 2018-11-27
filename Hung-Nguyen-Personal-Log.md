@@ -46,3 +46,7 @@
 * Worked on PoC
 * Movement with controller build
  
+**Nov 12th 2018 - Nov 16th 2018**
+* Met with group to work on movement
+* Tested door scripts/build
+* Getting everything in order for PoC
