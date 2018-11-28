@@ -29,4 +29,10 @@ Met with Vidal. Sat down with Hung and learned how to set up and build app on to
 # November 16th, 2018
 Took rift home, finally got rift working with all of sdks and other things, and worked on teleportation and interaction scripts, cleaning up clutter from the prototyping phase, added to player script by adding additional functionality for processing oculus go controller raycasting, and uploaded and tested one of our 360 photos for the panoramic skybox. 
 
+# November 23rd, 2018
+I didn't do much due to Thanksgiving break.
+
+# November 30th, 2018
+Worked on fixing a tiny error with the game autoloading the dorm scene.
+
 https://github.com/SCCapstone/m3-rukiab
