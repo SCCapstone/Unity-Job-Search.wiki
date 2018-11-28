@@ -1,3 +1,12 @@
+### Nov 28, 2018
+
+Demo:
+
+- Have a room, can move around, point to door, open menu. 
+
+Still some work needs to get done for demo.
+
+
 ### Nov 7, 2018
 Did not attend
 - Victor Phillips [@vmattphillips](https://github.com/vmattphillips)
