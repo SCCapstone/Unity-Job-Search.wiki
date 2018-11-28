@@ -4,7 +4,7 @@ Demo:
 
 - Have a room, can move around, point to door, open menu. 
 
-Still some work needs to get done for demo.
+Some work needs to get done for demo: sound, photosphere, teleport to somewhere, add some user interaction with something in the world.
 
 
 ### Nov 7, 2018
