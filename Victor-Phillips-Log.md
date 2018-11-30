@@ -1,6 +1,14 @@
+Week 13: Friday, November 30th 2018
+----------------------------------------------------------------------------------------------------------------------------
+* Scene for start menu created, still working on the script to make it work with VR.
+
+Week 12: Friday, November 23rd 2018
+----------------------------------------------------------------------------------------------------------------------------
+* Starting work on a start screen / main menu. And a script to go with it.
+
 Week 11: Friday, November 16th 2018
 ----------------------------------------------------------------------------------------------------------------------------
-*Met with group to get the latest version built on everyone's machines properly
+* Met with group to get the latest version built on everyone's machines properly
 
 Week 10: Friday, November 9th 2018
 ----------------------------------------------------------------------------------------------------------------------------
