@@ -1,3 +1,7 @@
+**Nov 30, 2018**
+
+Met with group to test builds and decide what we still have left to implement. Decided on and began implementing a strategy to teleport between 360 photo skyboxes. Also, confirmed our presentation date to be Dec 7.
+
 **Nov 23, 2018**
 
 Loaded in the 360 images into Unity and converted them into skyboxes. Then created scenes that use the skyboxes, which a functional player camera, worked on creating game objects that can be used to navigate these skybox scenes.
