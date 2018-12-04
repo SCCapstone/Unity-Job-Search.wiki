@@ -54,3 +54,8 @@
 **Nov 19th 2018 - Nov 23rd 2018**
 * Fixing Bugs and getting Unity to Build Correctly
 * THANKSGIVING BREAK
+
+**Nov 26th 2018 - Nov 30rd 2018**
+* Fixed door script, main menu scripts
+* Met with team to work on PoC and demo
+* Getting things ready for demo
