@@ -35,4 +35,7 @@ I didn't do much due to Thanksgiving break.
 # November 30th, 2018
 Worked on fixing a tiny error with the game autoloading the dorm scene.
 
+# December 5th, 2018
+ Met with group and helped build project for demo.
+
 https://github.com/SCCapstone/m3-rukiab
