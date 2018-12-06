@@ -59,3 +59,8 @@
 * Fixed door script, main menu scripts
 * Met with team to work on PoC and demo
 * Getting things ready for demo
+
+**Dec 3rd 2018 - Dec 7th 2018**
+* Testing and making sure everything builds for PoC
+* Fixing errors, bugs in scripts.
+
