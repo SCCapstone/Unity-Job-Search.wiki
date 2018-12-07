@@ -1,3 +1,7 @@
+**Dec 7, 2018**
+
+Presented Proof of Concept in the 1-4 meeting slot.
+
 **Nov 30, 2018**
 
 Met with group to test builds and decide what we still have left to implement. Decided on and began implementing a strategy to teleport between 360 photo skyboxes. Also, confirmed our presentation date to be Dec 7.
