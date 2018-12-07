@@ -36,6 +36,9 @@ I didn't do much due to Thanksgiving break.
 Worked on fixing a tiny error with the game autoloading the dorm scene.
 
 # December 5th, 2018
- Met with group and helped build project for demo.
+ Met with group and helped build project for demo. I build a modular setup but we didn't use it for the final project as it was a bit complicated.
+
+# December 7th, 2018
+ Met with group and presented. I brought an HDMI cable but thankfully we didn't have to use it. I helped demo the app. I really enjoyed all the presentations and I am really proud of everyone who presented.
 
 https://github.com/SCCapstone/m3-rukiab
