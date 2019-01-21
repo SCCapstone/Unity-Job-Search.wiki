@@ -64,3 +64,7 @@
 * Testing and making sure everything builds for PoC
 * Fixing errors, bugs in scripts.
 
+**January 14th - Jan 18th**
+* Setting up meeting with Vidal, and Fiedler.
+* First week of class after break so not much
+
