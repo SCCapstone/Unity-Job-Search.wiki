@@ -1,3 +1,14 @@
+### Jan 30, 2019
+
+Got photos of Career Fair.
+
+Use [Unity Test Runner](https://docs.unity3d.com/Manual/testing-editortestsrunner.html)
+
+For next meeting:
+- Add Beta Issues 
+- demo
+
+
 ### Nov 28, 2018
 
 Demo:
@@ -83,9 +94,9 @@ For next meeting:
 
 
 # Members
-
-- Rukia Brooks [@rukiab](https://github.com/rukiab)
 - Nathaniel Ulmer [@ktmn110](https://github.com/ktmn110)
 - Victor Phillips [@vmattphillips](https://github.com/vmattphillips)
 - Hung Nguyen [@SeiZed01](https://github.com/SeiZed01)
 - Matthew Rickabaugh [@rickabm](https://github.com/rickabm)
+
+- Rukia Brooks [@rukiab](https://github.com/rukiab) - 490 only
