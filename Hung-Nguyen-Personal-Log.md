@@ -68,3 +68,11 @@
 * Setting up meeting with Vidal, and Fiedler.
 * First week of class after break so not much
 
+**January 21st - January 25th**
+* Career Fair photos
+* studying issues from PoC
+
+**January 28th - Feb 1st**
+* Met with Fiedler
+* Worked on Unit Testings
+* Learned Unity Test Runner
