@@ -1,78 +1,97 @@
-**September 3-7th 2018**
-* Met with team to discuss Milestone 1 and 2. Select meeting times, and etc.
-* Discussed Roles
+**January 28th - Feb 1st**
+* Met with Fiedler
+* Worked on Unit Testings
+* Learned Unity Test Runner
 
-**September 10th - 14th 2018**
-* Scheduled meet with client to discuss SDLC and more info on project and to see how creative we can go
-* Whole week cancelled due to Hurricane Florence
-* Discussed Milestones online and M4 deadline was extended.
+**January 21st - January 25th**
+* Career Fair photos
+* studying issues from PoC
 
-**September 17th - 21th 2018**
-* Met with client to discuss details and SDLC of the project
-* Learning Unity3D
-* Finishing project description page and designs for Milestone 4 and 5
+**January 14th - Jan 18th**
+* Setting up meeting with Vidal, and Fiedler.
+* First week of class after break so not much
 
-**September 24th - 28th 2018**
-* Met with Dr. Vidal regarding project to think of more features /interactions
-* Learning Unity for Research Milestone
-* Working on Detailed Design Milestone
-
-**October 1st - 5th 2018**
-* Met with client to get Oculus gear
-* Working on Research Milestone
-
-**October 8th - 12th 2018**
-* Met with Dr. Vidal
-* Learning Unity for Research Milestone
-* Working on Requirements Milestone
-
-**October 15th - 19th 2018**
-* Met with TA for M3 Link: https://github.com/SCCapstone/m3-SeiZed01
-* Added more info into Requirements
-* Working on Architecture
-
-**October 22th - 26th 2018**
-* Working on Source Control Milestone
-* Learning Oculus Go and setting it up
-* Met with Dr. Vidal
-
-**October 29th - Nov 2nd 2018**
-* Group Meet
-* Proof of Concept Development
-* Working on OVRCameraRig inside the Dorm Scene
-
-**Nov 5th 2018 - Nov 9th 2018**
-* Demoed to Vidal
-* Worked on PoC
-* Movement with controller build
- 
-**Nov 12th 2018 - Nov 16th 2018**
-* Met with group to work on movement
-* Tested door scripts/build
-* Getting everything in order for PoC
-
-**Nov 19th 2018 - Nov 23rd 2018**
-* Fixing Bugs and getting Unity to Build Correctly
-* THANKSGIVING BREAK
+**Dec 3rd 2018 - Dec 7th 2018**
+* Testing and making sure everything builds for PoC
+* Fixing errors, bugs in scripts.
 
 **Nov 26th 2018 - Nov 30rd 2018**
 * Fixed door script, main menu scripts
 * Met with team to work on PoC and demo
 * Getting things ready for demo
 
-**Dec 3rd 2018 - Dec 7th 2018**
-* Testing and making sure everything builds for PoC
-* Fixing errors, bugs in scripts.
+**Nov 19th 2018 - Nov 23rd 2018**
+* Fixing Bugs and getting Unity to Build Correctly
+* THANKSGIVING BREAK
+ 
+**Nov 12th 2018 - Nov 16th 2018**
+* Met with group to work on movement
+* Tested door scripts/build
+* Getting everything in order for PoC
 
-**January 14th - Jan 18th**
-* Setting up meeting with Vidal, and Fiedler.
-* First week of class after break so not much
+**Nov 5th 2018 - Nov 9th 2018**
+* Demoed to Vidal
+* Worked on PoC
+* Movement with controller build
 
-**January 21st - January 25th**
-* Career Fair photos
-* studying issues from PoC
+**October 29th - Nov 2nd 2018**
+* Group Meet
+* Proof of Concept Development
+* Working on OVRCameraRig inside the Dorm Scene
 
-**January 28th - Feb 1st**
-* Met with Fiedler
-* Worked on Unit Testings
-* Learned Unity Test Runner
+**October 22th - 26th 2018**
+* Working on Source Control Milestone
+* Learning Oculus Go and setting it up
+* Met with Dr. Vidal
+
+**October 15th - 19th 2018**
+* Met with TA for M3 Link: https://github.com/SCCapstone/m3-SeiZed01
+* Added more info into Requirements
+* Working on Architecture
+
+**October 8th - 12th 2018**
+* Met with Dr. Vidal
+* Learning Unity for Research Milestone
+* Working on Requirements Milestone
+
+**October 1st - 5th 2018**
+* Met with client to get Oculus gear
+* Working on Research Milestone
+
+**September 24th - 28th 2018**
+* Met with Dr. Vidal regarding project to think of more features /interactions
+* Learning Unity for Research Milestone
+* Working on Detailed Design Milestone
+
+**September 17th - 21th 2018**
+* Met with client to discuss details and SDLC of the project
+* Learning Unity3D
+* Finishing project description page and designs for Milestone 4 and 5
+
+**September 10th - 14th 2018**
+* Scheduled meet with client to discuss SDLC and more info on project and to see how creative we can go
+* Whole week cancelled due to Hurricane Florence
+* Discussed Milestones online and M4 deadline was extended.
+
+**September 3-7th 2018**
+* Met with team to discuss Milestone 1 and 2. Select meeting times, and etc.
+* Discussed Roles
+---------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
