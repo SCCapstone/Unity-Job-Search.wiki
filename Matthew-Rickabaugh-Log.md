@@ -1,3 +1,11 @@
+**Feb 1, 2019**
+
+Brainstormed ideas for testing Milestone, merged the testing branch to the master branch. 
+
+**Jan 25, 2019**
+
+Went to the Career Fair to get pictures with the 360 camera.
+
 **Dec 7, 2018**
 
 Presented Proof of Concept in the 1-4 meeting slot.
