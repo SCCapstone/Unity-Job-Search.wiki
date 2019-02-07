@@ -1,4 +1,4 @@
-Week 23: Friday, February 8st 2019
+Week 23: Friday, February 8th 2019
 ----------------------------------------------------------------------------------------------------------------------------
 * Edited Photos to fit VR in PhotoShop
 * Worked with Matthew to add the photos to the project
