@@ -1,3 +1,5 @@
+TODO: Discuss about testing [#71](../issues/71) 
+
 ### Jan 30, 2019
 
 Got photos of Career Fair.
