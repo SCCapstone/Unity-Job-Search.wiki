@@ -1,5 +1,10 @@
+**Feb 4th - Feb 8th**
+* Added Handshake feature
+* Fixed door bugs
+* Fixed button glitches
+
+
 **January 28th - Feb 1st**
-* Met with Fiedler
 * Worked on Unit Testings
 * Learned Unity Test Runner
 
