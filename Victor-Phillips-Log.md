@@ -1,3 +1,22 @@
+Week 23: Friday, February 8st 2019
+----------------------------------------------------------------------------------------------------------------------------
+* Edited Photos to fit VR in PhotoShop
+* Worked with Matthew to add the photos to the project
+
+Week 22: Friday, February 1st 2019
+----------------------------------------------------------------------------------------------------------------------------
+* Had meeting with Vidal
+* Took 360 photos of career fair
+
+Week 21: Friday, January 25th 2019
+----------------------------------------------------------------------------------------------------------------------------
+* Begin discussion for Unit testing
+* Worked to schedule meeting with client
+
+Weeks 14-20: Friday, December 7th 2018 - Friday, January 18th 2019
+----------------------------------------------------------------------------------------------------------------------------
+* Winter Break
+
 Week 13: Friday, November 30th 2018
 ----------------------------------------------------------------------------------------------------------------------------
 * Scene for start menu created, still working on the script to make it work with VR.
