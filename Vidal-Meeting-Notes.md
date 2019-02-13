@@ -1,4 +1,23 @@
-TODO: Discuss about testing [#71](../issues/71) 
+### Feb 13, 2019
+- Nathaniel Ulmer [@ktmn110](https://github.com/ktmn110)
+
+TODO: Discuss about testing [#71](../issues/71)
+
+For testing: can run Unit tests with TestRunner. But no behavioral tests.
+
+Demo: New job fair, handshake demo video.
+
+For beta:
+- Add game objects
+- mock interview
+- laptop resume
+- more music and audio
+
+TODO:
+- Add features as beta Issues.
+
+For next meeting:
+- demo
 
 ### Jan 30, 2019
 
