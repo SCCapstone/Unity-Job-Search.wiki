@@ -1,3 +1,7 @@
+** Feb 11th - Feb 15th
+* Demoed to Vidal weekly meeting
+* Working on features for demo. (Resume, Back button, and laptop menu)
+
 **Feb 4th - Feb 8th**
 * Added Handshake feature
 * Fixed door bugs
