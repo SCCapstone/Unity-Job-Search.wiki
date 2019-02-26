@@ -1,3 +1,12 @@
+**Feb 25th - March 1st**
+* Completed Menu for Resume so when we click another Menu pops up
+* Added 3 new buttons for the menu
+* Resume and Pics/Vids for Beta
+
+**Feb 18th - Feb 22nd**
+* Worked on menu to add Resume
+* Completed Menu for Resume enough for beta
+
 **Feb 11th - Feb 15th**
 * Demoed to Vidal weekly meeting
 * Working on features for demo. (Resume, Back button, and laptop menu)
