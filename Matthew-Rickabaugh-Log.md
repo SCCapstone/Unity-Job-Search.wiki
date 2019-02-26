@@ -1,3 +1,15 @@
+**Feb 22, 2019**
+
+Met with group and talked about what we want to have included in the project by the Beta deadline. Decided on implementing most of the resources through the laptop game object in the "dorm room" game scene. Decided on a simpler, "RPG-like" way of implementing the mock interview, through the laptop.
+
+**Feb 15, 2019**
+
+Met with client and talked about expectations for the final project. Demo'd the project to one of the School of Business Deans. Talked about the benefits of Virtual Reality with the dean, and why our project was going to be useful.
+
+**Feb 8, 2019**
+
+Added game scenes that utilized the career fair 360 pictures, as well as game objects to navigate between them.
+
 **Feb 1, 2019**
 
 Brainstormed ideas for testing Milestone, merged the testing branch to the master branch. 
