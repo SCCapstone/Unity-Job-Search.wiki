@@ -1,3 +1,13 @@
+### Feb 27, 2019
+
+Demo:
+- resumes, video, handshake
+
+Still a couple of Issues open for Beta.
+
+For next meeting:
+- Discuss RC1 issues
+
 ### Feb 13, 2019
 - Nathaniel Ulmer [@ktmn110](https://github.com/ktmn110)
 
