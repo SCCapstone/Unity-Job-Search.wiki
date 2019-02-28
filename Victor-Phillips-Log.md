@@ -1,3 +1,16 @@
+Week 26: Friday, March 1st 2019
+----------------------------------------------------------------------------------------------------------------------------
+* Starting work on Interviewing Feature
+* Meeting with Vidal about closing all issues before milestone
+
+Week 25: Friday, February 22nd 2019
+----------------------------------------------------------------------------------------------------------------------------
+* Resolving issues on unity Dorm scene, possibly version conflicts
+
+Week 24: Friday, February 15th 2019
+----------------------------------------------------------------------------------------------------------------------------
+* Designing required functionality of Interviewing feature
+
 Week 23: Friday, February 8th 2019
 ----------------------------------------------------------------------------------------------------------------------------
 * Edited Photos to fit VR in PhotoShop
