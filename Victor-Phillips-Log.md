@@ -10,6 +10,7 @@ Week 25: Friday, February 22nd 2019
 Week 24: Friday, February 15th 2019
 ----------------------------------------------------------------------------------------------------------------------------
 * Designing required functionality of Interviewing feature
+* BG sounds and music added to appropriate scenes
 
 Week 23: Friday, February 8th 2019
 ----------------------------------------------------------------------------------------------------------------------------
