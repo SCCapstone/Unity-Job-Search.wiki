@@ -1,6 +1,6 @@
 Week 26: Friday, March 1st 2019
 ----------------------------------------------------------------------------------------------------------------------------
-* Starting work on Interviewing Feature
+* Finishing the work on Interviewing Feature
 * Meeting with Vidal about closing all issues before milestone
 
 Week 25: Friday, February 22nd 2019
