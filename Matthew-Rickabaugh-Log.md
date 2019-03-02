@@ -1,3 +1,7 @@
+**Mar 1, 2019**
+
+Worked on implementing mock interview menus and mp3's. Made it so the player will only be notified of the mock interview after they have visited the job fair. Fixed bug where player could not click on menus after accepting the interview invitation. 
+
 **Feb 22, 2019**
 
 Met with group and talked about what we want to have included in the project by the Beta deadline. Decided on implementing most of the resources through the laptop game object in the "dorm room" game scene. Decided on a simpler, "RPG-like" way of implementing the mock interview, through the laptop.
