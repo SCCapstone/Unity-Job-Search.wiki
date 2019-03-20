@@ -1,3 +1,14 @@
+### Mar 20, 2019
+
+Todo
+- Move all open Issues to RC1
+- Add "bonus" feature to RC1 Issues, and all needed features.
+- when done adding RC1 issues @-mention me so I can approve them
+
+For next meeting:
+- demo
+
+
 ### Feb 27, 2019
 
 Demo:
