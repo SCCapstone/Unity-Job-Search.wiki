@@ -3,7 +3,7 @@
 * Trying to solve low quality pics on laptop
 
 **March 18th - 22th**
-*Met with Vidal
+* Met with Vidal
 * Worked on RC1 Features and bugs
 
 **March 11th - March 15th**
