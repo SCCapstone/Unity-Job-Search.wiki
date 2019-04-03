@@ -1,3 +1,22 @@
+### Apr 3, 2019
+
+RC1 Issues:
+
+[#98 How to Navigate Screen/Canvas](../issues/98)  
+[#97 Another Career Center](../issues/97)  
+[#90 Windows should probably look out into the Horseshoe](../issues/90)  
+[#80 Audio bug](../issues/80)  
+[#93 Delete "Button Touched" message](../issues/93)  
+[#92 Add game objects(Bonus Feature)](../issues/92)  
+[#89 Menu invisible if standing in front of laptop](../issues/89)  
+[#88 Messed up Menu screen when clicking on laptop](../issues/88)  
+[#86 Can't step into career center](../issues/86)  
+[#85 Can't see resume examples clearly.](../issues/85)  
+[#84 Can't move around in job fair and no phone interview](../issues/84)  
+[#60 OVRController Camera/Pointer views](../issues/60)  
+
+
+
 ### Mar 20, 2019
 
 Todo
