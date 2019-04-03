@@ -15,6 +15,9 @@ RC1 Issues:
 [#84 Can't move around in job fair and no phone interview](../issues/84)  
 [#60 OVRController Camera/Pointer views](../issues/60)  
 
+Demo:
+
+- help textboxes popups in career center, and career fair
 
 
 ### Mar 20, 2019
