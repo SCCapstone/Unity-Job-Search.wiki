@@ -1,3 +1,8 @@
+**April 1st - 5th**
+* Demo for Vidal
+* Hoverable Tips 
+* Worked on getting issues for RC1 ready
+
 **March 25th - 29th**
 * Worked on fixing the laptop behind wall issues
 * Trying to solve low quality pics on laptop
