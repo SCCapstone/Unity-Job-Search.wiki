@@ -2,6 +2,9 @@
 * Demo for Vidal
 * Hoverable Tips 
 * Worked on getting issues for RC1 ready
+* Worked on tips for Swearingen Scene
+* Fixed Audio
+* Added Instructional Canvas and etc to Start
 
 **March 25th - 29th**
 * Worked on fixing the laptop behind wall issues
