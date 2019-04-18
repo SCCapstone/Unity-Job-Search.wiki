@@ -1,3 +1,18 @@
+Friday, April 19th 2019
+----------------------------------------------------------------------------------------------------------------------------
+* Fixing Menu issue
+* Fixing misplacement of 3D objects
+* Fixing teleportation ambiguity issue 
+
+Friday, April 12th 2019
+----------------------------------------------------------------------------------------------------------------------------
+* QA Testing MVB project, reporting bugs and issues
+
+Friday, April 5th 2019
+----------------------------------------------------------------------------------------------------------------------------
+* Bug Fixings and Enhancements
+* Making dorm room more Gamecocky
+
 Friday, March 29th 2019
 ----------------------------------------------------------------------------------------------------------------------------
 * Took Spherical photos of Swearingen with Khalil 
