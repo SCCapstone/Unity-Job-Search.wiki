@@ -1,3 +1,31 @@
+**April 18, 2019**
+
+Brainstormed with team about other things we could add to the Dorm Room scene to increase interactivity. Looking to add trivial things, like a ball that can be thrown, or adding more songs to the radio.
+
+**April 13, 2019**
+
+Went through the other VR groups project with team and found issues with the project. Some of their scene transitions were not functioning as advertised. Some of the 3D images looked a bit dated (the IBM building was not fully built in one of the scenes).
+
+**April 6, 2019**
+
+Went through issues assigned, addressed the issue pertaining to the aesthetic of the paintings in Dorm Room scene. Added more USC related images, instead of those scary "anti-USC" mountains. 
+
+**Mar 29, 2019**
+
+Nothing. (Exam Week)
+
+**Mar 22, 2019**
+
+Brainstormed with team about other ways we could increase interactivity. Decided on adding Game Objects that look like exclamation marks. When the player ray-casts the object it would display helpful information.
+
+**Mar 15, 2019**
+
+Helped team add the final set of game scenes to the project.
+
+**Mar 8, 2019**
+
+Worked on debugging a ray-casting error that was only affecting a specific game scene. Isolated the bug down to an if statement, brainstormed with team about how to fix. Eventually resolved the bug,
+
 **Mar 1, 2019**
 
 Worked on implementing mock interview menus and mp3's. Made it so the player will only be notified of the mock interview after they have visited the job fair. Fixed bug where player could not click on menus after accepting the interview invitation. 
