@@ -1,3 +1,14 @@
+**April 15th - 19th**
+* Worked on fixing bugs and additional feature(campus map) 
+* Met with client for feedback
+* Met with Vidal
+* Wrapping up the project
+
+**April 8th - 12th**
+* Tested other groups apk files and did QA
+* Fixed bugs from RC1
+* QA for other team
+
 **April 1st - 5th**
 * Demo for Vidal
 * Hoverable Tips 
