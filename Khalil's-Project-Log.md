@@ -10,7 +10,7 @@ Week #32 04/14/2019
 * Communication with Fiedler about final delivery
 * Unity coding
 
-Week #31 - 04/06/2019
+Week #31 - 04/07/2019
 --------------------------------------------------------------------------------------------------------------------------
 * Insert VR versions of career center photos
 * Career center location change coding
