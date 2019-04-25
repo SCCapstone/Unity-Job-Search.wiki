@@ -1,3 +1,8 @@
+**April 22nd - 26th**
+* QA Stuff, Peer reviews, website
+* Last week 
+* Preparing for Demo
+
 **April 15th - 19th**
 * Worked on fixing bugs and additional feature(campus map) 
 * Met with client for feedback
