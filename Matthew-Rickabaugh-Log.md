@@ -1,3 +1,7 @@
+**April 26, 2019**
+
+Met with group to do one final run-through of the application, making sure our last pushes were running correctly. Then Discussed what would be on our presentation and who would present what.
+
 **April 18, 2019**
 
 Brainstormed with team about other things we could add to the Dorm Room scene to increase interactivity. Looking to add trivial things, like a ball that can be thrown, or adding more songs to the radio.
