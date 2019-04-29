@@ -1,3 +1,6 @@
+** April 30th **
+* Demo/Presentation 
+
 **April 22nd - 26th**
 * QA Stuff, Peer reviews, website
 * Last week 
