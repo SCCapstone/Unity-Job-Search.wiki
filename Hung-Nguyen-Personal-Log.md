@@ -1,4 +1,4 @@
-** April 30th **
+**April 30th**
 * Demo/Presentation 
 
 **April 22nd - 26th**
